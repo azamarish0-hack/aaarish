@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calculator</title>
+<link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#ff9f43">
+
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+
+    <link rel="stylesheet" href="arish.css">
+    <link rel="stylesheet" href="theme.css">
+   
+      
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+
+<body>
+<input type="text" class="input" placeholder="0">
+<span class="preview"></span>
+
+  
+    <main class="main">
+
+        <!-- First Row -->
+    <div class="fst">
+    
+        <button class="btn function" data-value="AC">
+            AC
+        </button>
+    
+        <button class="btn function" data-value="delete">
+            <i class="fa-solid fa-delete-left"></i>
+            <span class="fallback">⌫</span>
+        </button>
+    
+        <button class="btn operator" data-value="%">
+            <i class="fa-solid fa-percent"></i>
+            <span class="fallback">%</span>
+        </button>
+    
+        <button class="btn operator" data-value="÷">
+            <i class="fa-solid fa-divide"></i>
+            <span class="fallback">÷</span>
+        </button>
+    
+    </div>
+    
+    
+    <div class="scnd">
+    
+        <button class="btn number" data-value="7">7</button>
+        <button class="btn number" data-value="8">8</button>
+        <button class="btn number" data-value="9">9</button>
+    
+        <button class="btn operator" data-value="×">
+            <i class="fa-solid fa-xmark"></i>
+            <span class="fallback">×</span>
+        </button>
+    
+    </div>
+    
+    
+    <div class="thrd">
+    
+        <button class="btn number" data-value="4">4</button>
+        <button class="btn number" data-value="5">5</button>
+        <button class="btn number" data-value="6">6</button>
+    
+        <button class="btn operator" data-value="-">
+            <i class="fa-solid fa-minus"></i>
+            <span class="fallback">−</span>
+        </button>
+    
+    </div>
+    
+    
+    <div class="forth">
+    
+        <button class="btn number" data-value="1">1</button>
+        <button class="btn number" data-value="2">2</button>
+        <button class="btn number" data-value="3">3</button>
+    
+        <button class="btn operator" data-value="+">
+            <i class="fa-solid fa-plus"></i>
+            <span class="fallback">+</span>
+        </button>
+    
+    </div>
+    
+    
+    <div class="fift">
+    
+        <button class="btn number" data-value="0">0</button>
+    
+        <button class="btn number" data-value=".">
+            .
+        </button>
+    
+        <button class="btn function" data-value="theme">
+            <i class="fa-solid fa-moon"></i>
+            <span class="fallback">☾</span>
+        </button>
+    
+        <button class="btn equal" data-value="=">
+            <i class="fa-solid fa-equals"></i>
+            <span class="fallback">=</span>
+        </button>
+    
+    </div>
+
+    </main>
+
+
+    <script src="app.js"></script>
+    <script src="app.js"></script>
+    
+    <script>
+        if ("serviceWorker" in navigator) {
+
+            window.addEventListener("load", () => {
+
+                navigator.serviceWorker.register("./sw.js")
+                    .then(() => {
+                        console.log("Service Worker registered");
+                    })
+                    .catch((error) => {
+                        console.log("Service Worker error:", error);
+                    });
+
+            });
+
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,156 @@
+/* =========================
+   THEME 1 — Midnight Orange
+========================= */
+
+body.theme1 {
+    background: #121212;
+}
+
+body.theme1 .input {
+    background: #121212;
+    color: white;
+}
+
+body.theme1 .number {
+    background: #2f3542;
+    color: white;
+}
+
+body.theme1 .function,
+body.theme1 .operator {
+    background: #ff9f43;
+    color: white;
+}
+
+body.theme1 .equal {
+    background: #20bf6b;
+    color: white;
+}
+
+
+/* =========================
+   THEME 2 — Ocean Blue
+========================= */
+
+body.theme2 {
+    background: #071e3d;
+}
+
+body.theme2 .input {
+    background: #071e3d;
+    color: #eaf6ff;
+}
+
+body.theme2 .number {
+    background: #123c69;
+    color: white;
+}
+
+body.theme2 .function,
+body.theme2 .operator {
+    background: #087ea4;
+    color: white;
+}
+
+body.theme2 .equal {
+    background: #00b894;
+    color: white;
+}
+
+
+/* =========================
+   THEME 3 — Purple Neon
+========================= */
+
+body.theme3 {
+    background: #160d25;
+}
+
+body.theme3 .input {
+    background: #160d25;
+    color: white;
+}
+
+body.theme3 .number {
+    background: #30204a;
+    color: white;
+}
+
+body.theme3 .function,
+body.theme3 .operator {
+    background: #8e44ad;
+    color: white;
+}
+
+body.theme3 .equal {
+    background: #e84393;
+    color: white;
+}
+
+
+/* =========================
+   THEME 4 — Forest Green
+========================= */
+
+body.theme4 {
+    background: #0b1f17;
+}
+
+body.theme4 .input {
+    background: #0b1f17;
+    color: #ecfff7;
+}
+
+body.theme4 .number {
+    background: #183d2c;
+    color: white;
+}
+
+body.theme4 .function,
+body.theme4 .operator {
+    background: #27864b;
+    color: white;
+}
+
+body.theme4 .equal {
+    background: #00b894;
+    color: white;
+}
+
+
+/* =========================
+   THEME 5 — Rose / Pink
+========================= */
+
+/* =========================
+   THEME 5 — SIMPLE
+========================= */
+
+body.theme5 {
+    background: #f5f5f5;
+}
+
+body.theme5 .input {
+    background: #f5f5f5;
+    color: #222;
+}
+
+body.theme5 .number {
+    background: #e0e0e0;
+    color: #222;
+}
+
+body.theme5 .function,
+body.theme5 .operator {
+    background: #d6d6d6;
+    color: #222;
+}
+
+body.theme5 .equal {
+    background: #4caf50;
+    color: white;
+}
+
+body.theme5 .preview {
+    color: #777;
+}

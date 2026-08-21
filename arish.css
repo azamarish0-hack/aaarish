@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+}
+
+.input {
+    width: 100%;
+    height: 9rem;
+
+    padding: 1rem;
+
+    border: none;
+    outline: none;
+
+    text-align: right;
+
+    font-size: 6rem;
+
+    margin-top: 6rem;
+    margin-bottom: 3rem;
+
+    white-space: nowrap;
+    overflow: hidden;
+    /* padding-top: 7rem; */
+    /* border: 2px solid red; */
+    padding-top: 2rem;
+}
+
+.input::placeholder{
+
+    color: black;
+}
+
+
+
+
+
+.main>div {
+    display: flex;
+    justify-content: center;
+    /* gap: 10px; */
+    margin-bottom: 10px;
+}
+
+.btn {
+    width: clamp(100px, 30vw, 100px);
+    height: clamp(100px, 30vw, 100px);
+
+    border: none;
+    outline: none;
+    border-radius: 50%;
+
+    font-size: clamp(30px, 20vw, 30px);
+    font-weight: bold;
+
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+
+    transition: box-shadow 0.2s ease;
+}
+.main {
+    padding: 0 0px;
+}
+
+/* All buttons */
+/* .btn {
+    width: 7rem;
+    height: 7rem;
+
+    border: none;
+    outline: none;
+    border-radius: 50%;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
+    box-shadow: none;
+} */
+    /* transition: box-shadow 0.2s ease;
+
+
+/* Numbers */
+.number {
+    background: #2f3542;
+    color: white;
+}
+
+/* AC, Delete, Moon */
+.function {
+    background: #ff9f43;
+    color: white;
+}
+
+/* %, ÷, ×, -, + */
+.operator {
+    background: #ff9f43;
+    color: white;
+}
+
+/* Equal */
+.equal {
+    background: #20bf6b;
+    color: white;
+}
+
+/* Click/focus par blue box nahi */
+/* .btn:focus,
+.btn:focus-visible,
+.btn:active {
+    outline: none;
+    box-shadow: none;
+} */
+
+/* /* Hover * */
+
+
+
+
+
+.btn:hover {
+   border: 2px solid rgb(71, 250, 235);
+}
+
+.screen {
+    min-width: 0;
+    max-width: 100%;
+
+    font-size: 4rem;
+    line-height: 1;
+
+    white-space: nowrap;
+    text-align: right;
+
+    overflow: hidden;
+}
+
+.cursor {
+    flex-shrink: 0;
+
+    margin-left: 3px;
+
+    font-size: 4rem;
+    line-height: 1;
+
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+.preview {
+    display: block;
+    text-align: right;
+
+    padding-right: 1rem;
+
+    font-size: 1.5rem;
+    color: #777;
+
+    min-height: 2rem;
+    /* margin-bottom: 4rem; */
+    margin-right: 1rem;
+    /* padding-bottom: 1rem; */
+}
+body.dark {
+    background: #121212;
+}
+
+body.dark .input {
+    background: #121212;
+    color: white;
+}
+
+body.dark .number {
+    background: #252a34;
+    color: white;
+}
+
+body.dark .function {
+    background: #ff9f43;
+    color: white;
+}
+
+body.dark .operator {
+    background: #ff9f43;
+    color: white;
+}
+
+body.dark .equal {
+    background: #20bf6b;
+    color: white;
+}
+
+body.dark .preview {
+    color: #aaa;
+}
+
+.fallback {
+    display: none;
+}
+
